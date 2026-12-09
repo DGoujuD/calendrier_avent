@@ -1,0 +1,6 @@
+@"
+config/config.php
+vendor/
+.env
+.DS_Store
+"@ | Out-File .gitignore -Encoding utf8
